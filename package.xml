@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>SettingSync</name>
+  <description>Selectively sync FreeCAD preferences, themes, shortcuts, toolbars, macros, preference packs, materials, and the installed add-on list across computers through a user-chosen synced folder.</description>
+  <version>0.1.0</version>
+  <date>2026-12-19</date>
+  <maintainer email="steven@retrocombs.com">Steven Combs</maintainer>
+  <license file="LICENSE">MIT</license>
+  <url type="repository" branch="main">https://github.com/stevencombs/SettingSync</url>
+  <url type="readme">https://raw.githubusercontent.com/stevencombs/SettingSync/main/README.md</url>
+  <url type="bugtracker">https://github.com/stevencombs/SettingSync/issues</url>
+  <icon>Resources/icons/SettingSync.svg</icon>
+  <freecadmin>1.0.0</freecadmin>
+  <tag>preferences</tag>
+  <tag>sync</tag>
+  <tag>productivity</tag>
+  <content>
+    <workbench>
+      <name>SettingSync</name>
+      <classname>SettingSyncWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/SettingSync.svg</icon>
+    </workbench>
+  </content>
+</package>
